@@ -1,0 +1,1 @@
+{"instance": "I20-24-1590", "model": "paper", "solver": "cpsat-on-milp", "seed": 1, "host": "slurm-compute-h21d5-u14-svn3", "status": "MEMORY_LIMIT", "rows": 2196655, "cols": 51516120, "nnz": 5687699425, "bytes_per_nnz_lower_bound": 24, "min_gb_needed": 127.1, "mem_limit_gb": 32.0}

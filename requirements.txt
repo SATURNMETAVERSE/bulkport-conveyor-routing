@@ -1,0 +1,8 @@
+# Python 3.10 or later
+ortools==9.15.6755      # CP-SAT, the version of the paper
+highspy>=1.7            # HiGHS: linear relaxations and the MILP checks (1.15.1 used for the paper's LPs here)
+docplex>=2.25           # CP Optimizer runs only; needs IBM ILOG CPLEX Optimization Studio 20.1
+openpyxl>=3.1           # reads the dataset of Mallah et al.
+pandas>=2.0             # analysis
+numpy>=1.24
+matplotlib>=3.7         # Gantt chart

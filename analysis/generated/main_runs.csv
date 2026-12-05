@@ -1,0 +1,631 @@
+instance,family,method,seed,solved,time
+I1-14-105,105 routes,"CPLEX, original MILP",0,1,13.47
+I1-14-1590,1590 routes,"CPLEX, original MILP",0,1,603.65
+I1-14-55,55 routes,"CPLEX, original MILP",0,1,5.09
+I1-8-105,105 routes,"CPLEX, original MILP",0,1,1.19
+I1-8-1590,1590 routes,"CPLEX, original MILP",0,1,510.26
+I1-8-55,55 routes,"CPLEX, original MILP",0,1,0.48
+I10-16-105,105 routes,"CPLEX, original MILP",0,1,10630.31
+I10-16-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I10-16-55,55 routes,"CPLEX, original MILP",0,1,792.54
+I10-26-105,105 routes,"CPLEX, original MILP",0,0,21600.0
+I10-26-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I10-26-55,55 routes,"CPLEX, original MILP",0,1,1424.97
+I11-16-105,105 routes,"CPLEX, original MILP",0,1,57.93
+I11-16-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I11-16-55,55 routes,"CPLEX, original MILP",0,1,9.57
+I11-26-105,105 routes,"CPLEX, original MILP",0,1,262.38
+I11-26-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I11-26-55,55 routes,"CPLEX, original MILP",0,1,64.83
+I12-16-105,105 routes,"CPLEX, original MILP",0,1,97.09
+I12-16-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I12-16-55,55 routes,"CPLEX, original MILP",0,1,37.96
+I12-26-105,105 routes,"CPLEX, original MILP",0,1,7691.77
+I12-26-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I12-26-55,55 routes,"CPLEX, original MILP",0,1,601.77
+I13-16-105,105 routes,"CPLEX, original MILP",0,1,7294.7
+I13-16-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I13-16-55,55 routes,"CPLEX, original MILP",0,1,81.38
+I13-26-105,105 routes,"CPLEX, original MILP",0,0,21600.0
+I13-26-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I13-26-55,55 routes,"CPLEX, original MILP",0,1,244.71
+I14-16-105,105 routes,"CPLEX, original MILP",0,0,21600.0
+I14-16-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I14-16-55,55 routes,"CPLEX, original MILP",0,0,21600.0
+I14-26-105,105 routes,"CPLEX, original MILP",0,0,21600.0
+I14-26-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I14-26-55,55 routes,"CPLEX, original MILP",0,0,21600.0
+I15-24-105,105 routes,"CPLEX, original MILP",0,1,61.31
+I15-24-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I15-24-55,55 routes,"CPLEX, original MILP",0,1,22.82
+I15-38-105,105 routes,"CPLEX, original MILP",0,1,265.62
+I15-38-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I15-38-55,55 routes,"CPLEX, original MILP",0,1,109.04
+I16-24-105,105 routes,"CPLEX, original MILP",0,1,2112.05
+I16-24-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I16-24-55,55 routes,"CPLEX, original MILP",0,1,363.16
+I16-38-105,105 routes,"CPLEX, original MILP",0,1,14055.65
+I16-38-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I16-38-55,55 routes,"CPLEX, original MILP",0,1,1941.57
+I17-24-105,105 routes,"CPLEX, original MILP",0,0,21600.0
+I17-24-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I17-24-55,55 routes,"CPLEX, original MILP",0,0,21600.0
+I17-38-105,105 routes,"CPLEX, original MILP",0,0,21600.0
+I17-38-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I17-38-55,55 routes,"CPLEX, original MILP",0,0,21600.0
+I18-24-105,105 routes,"CPLEX, original MILP",0,1,187.09
+I18-24-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I18-24-55,55 routes,"CPLEX, original MILP",0,1,149.09
+I18-38-105,105 routes,"CPLEX, original MILP",0,0,21600.0
+I18-38-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I18-38-55,55 routes,"CPLEX, original MILP",0,1,2473.48
+I19-24-105,105 routes,"CPLEX, original MILP",0,1,1412.11
+I19-24-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I19-24-55,55 routes,"CPLEX, original MILP",0,1,8295.3
+I19-38-105,105 routes,"CPLEX, original MILP",0,0,21600.0
+I19-38-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I19-38-55,55 routes,"CPLEX, original MILP",0,0,21600.0
+I2-14-105,105 routes,"CPLEX, original MILP",0,1,19.32
+I2-14-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I2-14-55,55 routes,"CPLEX, original MILP",0,1,6.31
+I2-8-105,105 routes,"CPLEX, original MILP",0,1,8.02
+I2-8-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I2-8-55,55 routes,"CPLEX, original MILP",0,1,1.14
+I20-24-105,105 routes,"CPLEX, original MILP",0,0,21600.0
+I20-24-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I20-24-55,55 routes,"CPLEX, original MILP",0,1,9539.99
+I20-38-105,105 routes,"CPLEX, original MILP",0,0,21600.0
+I20-38-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I20-38-55,55 routes,"CPLEX, original MILP",0,0,21600.0
+I21-24-105,105 routes,"CPLEX, original MILP",0,0,21600.0
+I21-24-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I21-24-55,55 routes,"CPLEX, original MILP",0,0,21600.0
+I21-38-105,105 routes,"CPLEX, original MILP",0,0,21600.0
+I21-38-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I21-38-55,55 routes,"CPLEX, original MILP",0,0,21600.0
+I3-14-105,105 routes,"CPLEX, original MILP",0,1,59.97
+I3-14-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I3-14-55,55 routes,"CPLEX, original MILP",0,1,14.38
+I3-8-105,105 routes,"CPLEX, original MILP",0,1,25.26
+I3-8-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I3-8-55,55 routes,"CPLEX, original MILP",0,1,3.15
+I4-14-105,105 routes,"CPLEX, original MILP",0,1,57.95
+I4-14-1590,1590 routes,"CPLEX, original MILP",0,1,928.63
+I4-14-55,55 routes,"CPLEX, original MILP",0,1,15.68
+I4-8-105,105 routes,"CPLEX, original MILP",0,1,8.52
+I4-8-1590,1590 routes,"CPLEX, original MILP",0,1,679.71
+I4-8-55,55 routes,"CPLEX, original MILP",0,1,1.9
+I5-14-105,105 routes,"CPLEX, original MILP",0,1,79.78
+I5-14-1590,1590 routes,"CPLEX, original MILP",0,1,1358.04
+I5-14-55,55 routes,"CPLEX, original MILP",0,1,17.9
+I5-8-105,105 routes,"CPLEX, original MILP",0,1,14.01
+I5-8-1590,1590 routes,"CPLEX, original MILP",0,1,952.96
+I5-8-55,55 routes,"CPLEX, original MILP",0,1,2.65
+I6-14-105,105 routes,"CPLEX, original MILP",0,1,155.74
+I6-14-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I6-14-55,55 routes,"CPLEX, original MILP",0,1,27.23
+I6-8-105,105 routes,"CPLEX, original MILP",0,1,41.4
+I6-8-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I6-8-55,55 routes,"CPLEX, original MILP",0,1,8.3
+I7-14-105,105 routes,"CPLEX, original MILP",0,1,455.1
+I7-14-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I7-14-55,55 routes,"CPLEX, original MILP",0,1,77.21
+I7-8-105,105 routes,"CPLEX, original MILP",0,1,85.5
+I7-8-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I7-8-55,55 routes,"CPLEX, original MILP",0,1,23.85
+I8-16-105,105 routes,"CPLEX, original MILP",0,1,33.85
+I8-16-1590,1590 routes,"CPLEX, original MILP",0,1,1788.59
+I8-16-55,55 routes,"CPLEX, original MILP",0,1,3.25
+I8-26-105,105 routes,"CPLEX, original MILP",0,1,116.89
+I8-26-1590,1590 routes,"CPLEX, original MILP",0,1,1511.8
+I8-26-55,55 routes,"CPLEX, original MILP",0,1,21.3
+I9-16-105,105 routes,"CPLEX, original MILP",0,1,113.04
+I9-16-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I9-16-55,55 routes,"CPLEX, original MILP",0,1,32.67
+I9-26-105,105 routes,"CPLEX, original MILP",0,1,196.55
+I9-26-1590,1590 routes,"CPLEX, original MILP",0,0,21600.0
+I9-26-55,55 routes,"CPLEX, original MILP",0,1,91.58
+I1-14-105,105 routes,"CPLEX, compact MILP",0,1,1.02
+I1-14-1590,1590 routes,"CPLEX, compact MILP",0,1,5.54
+I1-14-55,55 routes,"CPLEX, compact MILP",0,1,0.36
+I1-8-105,105 routes,"CPLEX, compact MILP",0,1,0.24
+I1-8-1590,1590 routes,"CPLEX, compact MILP",0,1,4.45
+I1-8-55,55 routes,"CPLEX, compact MILP",0,1,0.12
+I10-16-105,105 routes,"CPLEX, compact MILP",0,1,67.51
+I10-16-1590,1590 routes,"CPLEX, compact MILP",0,1,65.8
+I10-16-55,55 routes,"CPLEX, compact MILP",0,1,3.54
+I10-26-105,105 routes,"CPLEX, compact MILP",0,1,72.15
+I10-26-1590,1590 routes,"CPLEX, compact MILP",0,1,49.5
+I10-26-55,55 routes,"CPLEX, compact MILP",0,1,9.06
+I11-16-105,105 routes,"CPLEX, compact MILP",0,1,0.92
+I11-16-1590,1590 routes,"CPLEX, compact MILP",0,1,4.87
+I11-16-55,55 routes,"CPLEX, compact MILP",0,1,0.59
+I11-26-105,105 routes,"CPLEX, compact MILP",0,1,1.67
+I11-26-1590,1590 routes,"CPLEX, compact MILP",0,1,6.41
+I11-26-55,55 routes,"CPLEX, compact MILP",0,1,0.9
+I12-16-105,105 routes,"CPLEX, compact MILP",0,1,2.01
+I12-16-1590,1590 routes,"CPLEX, compact MILP",0,1,12.6
+I12-16-55,55 routes,"CPLEX, compact MILP",0,1,2.43
+I12-26-105,105 routes,"CPLEX, compact MILP",0,1,7.49
+I12-26-1590,1590 routes,"CPLEX, compact MILP",0,1,18.94
+I12-26-55,55 routes,"CPLEX, compact MILP",0,1,4.94
+I13-16-105,105 routes,"CPLEX, compact MILP",0,1,2.1
+I13-16-1590,1590 routes,"CPLEX, compact MILP",0,1,9.41
+I13-16-55,55 routes,"CPLEX, compact MILP",0,1,3.04
+I13-26-105,105 routes,"CPLEX, compact MILP",0,1,2.87
+I13-26-1590,1590 routes,"CPLEX, compact MILP",0,1,28.83
+I13-26-55,55 routes,"CPLEX, compact MILP",0,1,2.58
+I14-16-105,105 routes,"CPLEX, compact MILP",0,1,150.5
+I14-16-1590,1590 routes,"CPLEX, compact MILP",0,1,152.05
+I14-16-55,55 routes,"CPLEX, compact MILP",0,1,14463.46
+I14-26-105,105 routes,"CPLEX, compact MILP",0,1,361.43
+I14-26-1590,1590 routes,"CPLEX, compact MILP",0,1,475.39
+I14-26-55,55 routes,"CPLEX, compact MILP",0,0,21600.0
+I15-24-105,105 routes,"CPLEX, compact MILP",0,1,2.16
+I15-24-1590,1590 routes,"CPLEX, compact MILP",0,1,17.27
+I15-24-55,55 routes,"CPLEX, compact MILP",0,1,0.77
+I15-38-105,105 routes,"CPLEX, compact MILP",0,1,3.62
+I15-38-1590,1590 routes,"CPLEX, compact MILP",0,1,48.93
+I15-38-55,55 routes,"CPLEX, compact MILP",0,1,1.71
+I16-24-105,105 routes,"CPLEX, compact MILP",0,1,34.16
+I16-24-1590,1590 routes,"CPLEX, compact MILP",0,1,1183.65
+I16-24-55,55 routes,"CPLEX, compact MILP",0,1,9.08
+I16-38-105,105 routes,"CPLEX, compact MILP",0,1,85.55
+I16-38-1590,1590 routes,"CPLEX, compact MILP",0,1,5048.9
+I16-38-55,55 routes,"CPLEX, compact MILP",0,1,19.98
+I17-24-105,105 routes,"CPLEX, compact MILP",0,1,312.0
+I17-24-1590,1590 routes,"CPLEX, compact MILP",0,0,21600.0
+I17-24-55,55 routes,"CPLEX, compact MILP",0,1,161.83
+I17-38-105,105 routes,"CPLEX, compact MILP",0,1,512.15
+I17-38-1590,1590 routes,"CPLEX, compact MILP",0,0,21600.0
+I17-38-55,55 routes,"CPLEX, compact MILP",0,1,940.09
+I18-24-105,105 routes,"CPLEX, compact MILP",0,1,2.83
+I18-24-1590,1590 routes,"CPLEX, compact MILP",0,1,16.04
+I18-24-55,55 routes,"CPLEX, compact MILP",0,1,3.77
+I18-38-105,105 routes,"CPLEX, compact MILP",0,1,16.55
+I18-38-1590,1590 routes,"CPLEX, compact MILP",0,1,84.64
+I18-38-55,55 routes,"CPLEX, compact MILP",0,1,19.31
+I19-24-105,105 routes,"CPLEX, compact MILP",0,1,14.42
+I19-24-1590,1590 routes,"CPLEX, compact MILP",0,1,1246.25
+I19-24-55,55 routes,"CPLEX, compact MILP",0,1,343.16
+I19-38-105,105 routes,"CPLEX, compact MILP",0,1,67.84
+I19-38-1590,1590 routes,"CPLEX, compact MILP",0,1,449.82
+I19-38-55,55 routes,"CPLEX, compact MILP",0,1,1926.11
+I2-14-105,105 routes,"CPLEX, compact MILP",0,1,0.75
+I2-14-1590,1590 routes,"CPLEX, compact MILP",0,1,15.12
+I2-14-55,55 routes,"CPLEX, compact MILP",0,1,0.42
+I2-8-105,105 routes,"CPLEX, compact MILP",0,1,0.49
+I2-8-1590,1590 routes,"CPLEX, compact MILP",0,1,12.77
+I2-8-55,55 routes,"CPLEX, compact MILP",0,1,0.19
+I20-24-105,105 routes,"CPLEX, compact MILP",0,1,95.4
+I20-24-1590,1590 routes,"CPLEX, compact MILP",0,1,4662.16
+I20-24-55,55 routes,"CPLEX, compact MILP",0,1,108.27
+I20-38-105,105 routes,"CPLEX, compact MILP",0,1,468.13
+I20-38-1590,1590 routes,"CPLEX, compact MILP",0,0,21600.0
+I20-38-55,55 routes,"CPLEX, compact MILP",0,1,321.97
+I21-24-105,105 routes,"CPLEX, compact MILP",0,0,21600.0
+I21-24-1590,1590 routes,"CPLEX, compact MILP",0,0,21600.0
+I21-24-55,55 routes,"CPLEX, compact MILP",0,0,21600.0
+I21-38-105,105 routes,"CPLEX, compact MILP",0,0,21600.0
+I21-38-1590,1590 routes,"CPLEX, compact MILP",0,0,21600.0
+I21-38-55,55 routes,"CPLEX, compact MILP",0,0,21600.0
+I3-14-105,105 routes,"CPLEX, compact MILP",0,1,2.16
+I3-14-1590,1590 routes,"CPLEX, compact MILP",0,1,18.14
+I3-14-55,55 routes,"CPLEX, compact MILP",0,1,0.8
+I3-8-105,105 routes,"CPLEX, compact MILP",0,1,1.39
+I3-8-1590,1590 routes,"CPLEX, compact MILP",0,1,18.17
+I3-8-55,55 routes,"CPLEX, compact MILP",0,1,0.46
+I4-14-105,105 routes,"CPLEX, compact MILP",0,1,1.02
+I4-14-1590,1590 routes,"CPLEX, compact MILP",0,1,3.28
+I4-14-55,55 routes,"CPLEX, compact MILP",0,1,0.49
+I4-8-105,105 routes,"CPLEX, compact MILP",0,1,0.51
+I4-8-1590,1590 routes,"CPLEX, compact MILP",0,1,2.64
+I4-8-55,55 routes,"CPLEX, compact MILP",0,1,0.24
+I5-14-105,105 routes,"CPLEX, compact MILP",0,1,1.06
+I5-14-1590,1590 routes,"CPLEX, compact MILP",0,1,5.16
+I5-14-55,55 routes,"CPLEX, compact MILP",0,1,0.69
+I5-8-105,105 routes,"CPLEX, compact MILP",0,1,0.54
+I5-8-1590,1590 routes,"CPLEX, compact MILP",0,1,4.37
+I5-8-55,55 routes,"CPLEX, compact MILP",0,1,0.3
+I6-14-105,105 routes,"CPLEX, compact MILP",0,1,1.39
+I6-14-1590,1590 routes,"CPLEX, compact MILP",0,1,6.03
+I6-14-55,55 routes,"CPLEX, compact MILP",0,1,0.62
+I6-8-105,105 routes,"CPLEX, compact MILP",0,1,1.03
+I6-8-1590,1590 routes,"CPLEX, compact MILP",0,1,5.79
+I6-8-55,55 routes,"CPLEX, compact MILP",0,1,0.37
+I7-14-105,105 routes,"CPLEX, compact MILP",0,1,2.17
+I7-14-1590,1590 routes,"CPLEX, compact MILP",0,1,29.2
+I7-14-55,55 routes,"CPLEX, compact MILP",0,1,1.82
+I7-8-105,105 routes,"CPLEX, compact MILP",0,1,1.5
+I7-8-1590,1590 routes,"CPLEX, compact MILP",0,1,17.97
+I7-8-55,55 routes,"CPLEX, compact MILP",0,1,1.1
+I8-16-105,105 routes,"CPLEX, compact MILP",0,1,0.93
+I8-16-1590,1590 routes,"CPLEX, compact MILP",0,1,5.53
+I8-16-55,55 routes,"CPLEX, compact MILP",0,1,0.39
+I8-26-105,105 routes,"CPLEX, compact MILP",0,1,1.58
+I8-26-1590,1590 routes,"CPLEX, compact MILP",0,1,14.03
+I8-26-55,55 routes,"CPLEX, compact MILP",0,1,0.69
+I9-16-105,105 routes,"CPLEX, compact MILP",0,1,3.28
+I9-16-1590,1590 routes,"CPLEX, compact MILP",0,1,13.87
+I9-16-55,55 routes,"CPLEX, compact MILP",0,1,0.93
+I9-26-105,105 routes,"CPLEX, compact MILP",0,1,5.14
+I9-26-1590,1590 routes,"CPLEX, compact MILP",0,1,31.9
+I9-26-55,55 routes,"CPLEX, compact MILP",0,1,1.47
+I1-14-105,105 routes,"CPLEX, per-hour MILP",0,1,0.92
+I1-14-1590,1590 routes,"CPLEX, per-hour MILP",0,1,2.81
+I1-14-55,55 routes,"CPLEX, per-hour MILP",0,1,0.25
+I1-8-105,105 routes,"CPLEX, per-hour MILP",0,1,0.17
+I1-8-1590,1590 routes,"CPLEX, per-hour MILP",0,1,2.18
+I1-8-55,55 routes,"CPLEX, per-hour MILP",0,1,0.09
+I10-16-105,105 routes,"CPLEX, per-hour MILP",0,1,3.26
+I10-16-1590,1590 routes,"CPLEX, per-hour MILP",0,1,10.84
+I10-16-55,55 routes,"CPLEX, per-hour MILP",0,1,1.96
+I10-26-105,105 routes,"CPLEX, per-hour MILP",0,1,4.37
+I10-26-1590,1590 routes,"CPLEX, per-hour MILP",0,1,37.83
+I10-26-55,55 routes,"CPLEX, per-hour MILP",0,1,2.44
+I11-16-105,105 routes,"CPLEX, per-hour MILP",0,1,0.83
+I11-16-1590,1590 routes,"CPLEX, per-hour MILP",0,1,3.94
+I11-16-55,55 routes,"CPLEX, per-hour MILP",0,1,0.4
+I11-26-105,105 routes,"CPLEX, per-hour MILP",0,1,1.53
+I11-26-1590,1590 routes,"CPLEX, per-hour MILP",0,1,4.89
+I11-26-55,55 routes,"CPLEX, per-hour MILP",0,1,0.9
+I12-16-105,105 routes,"CPLEX, per-hour MILP",0,1,1.87
+I12-16-1590,1590 routes,"CPLEX, per-hour MILP",0,1,6.67
+I12-16-55,55 routes,"CPLEX, per-hour MILP",0,1,0.74
+I12-26-105,105 routes,"CPLEX, per-hour MILP",0,1,2.39
+I12-26-1590,1590 routes,"CPLEX, per-hour MILP",0,1,9.97
+I12-26-55,55 routes,"CPLEX, per-hour MILP",0,1,1.42
+I13-16-105,105 routes,"CPLEX, per-hour MILP",0,1,1.21
+I13-16-1590,1590 routes,"CPLEX, per-hour MILP",0,1,5.89
+I13-16-55,55 routes,"CPLEX, per-hour MILP",0,1,0.57
+I13-26-105,105 routes,"CPLEX, per-hour MILP",0,1,1.84
+I13-26-1590,1590 routes,"CPLEX, per-hour MILP",0,1,6.8
+I13-26-55,55 routes,"CPLEX, per-hour MILP",0,1,1.44
+I14-16-105,105 routes,"CPLEX, per-hour MILP",0,1,5.1
+I14-16-1590,1590 routes,"CPLEX, per-hour MILP",0,1,39.87
+I14-16-55,55 routes,"CPLEX, per-hour MILP",0,1,4.69
+I14-26-105,105 routes,"CPLEX, per-hour MILP",0,1,6.33
+I14-26-1590,1590 routes,"CPLEX, per-hour MILP",0,1,70.32
+I14-26-55,55 routes,"CPLEX, per-hour MILP",0,1,9.36
+I15-24-105,105 routes,"CPLEX, per-hour MILP",0,1,1.4
+I15-24-1590,1590 routes,"CPLEX, per-hour MILP",0,1,12.59
+I15-24-55,55 routes,"CPLEX, per-hour MILP",0,1,0.64
+I15-38-105,105 routes,"CPLEX, per-hour MILP",0,1,2.27
+I15-38-1590,1590 routes,"CPLEX, per-hour MILP",0,1,41.83
+I15-38-55,55 routes,"CPLEX, per-hour MILP",0,1,1.41
+I16-24-105,105 routes,"CPLEX, per-hour MILP",0,1,6.91
+I16-24-1590,1590 routes,"CPLEX, per-hour MILP",0,1,218.43
+I16-24-55,55 routes,"CPLEX, per-hour MILP",0,1,6.9
+I16-38-105,105 routes,"CPLEX, per-hour MILP",0,1,11.59
+I16-38-1590,1590 routes,"CPLEX, per-hour MILP",0,1,419.86
+I16-38-55,55 routes,"CPLEX, per-hour MILP",0,1,13.83
+I17-24-105,105 routes,"CPLEX, per-hour MILP",0,1,43.99
+I17-24-1590,1590 routes,"CPLEX, per-hour MILP",0,1,1337.19
+I17-24-55,55 routes,"CPLEX, per-hour MILP",0,1,17.71
+I17-38-105,105 routes,"CPLEX, per-hour MILP",0,1,59.21
+I17-38-1590,1590 routes,"CPLEX, per-hour MILP",0,1,2607.43
+I17-38-55,55 routes,"CPLEX, per-hour MILP",0,1,24.83
+I18-24-105,105 routes,"CPLEX, per-hour MILP",0,1,1.87
+I18-24-1590,1590 routes,"CPLEX, per-hour MILP",0,1,10.27
+I18-24-55,55 routes,"CPLEX, per-hour MILP",0,1,1.02
+I18-38-105,105 routes,"CPLEX, per-hour MILP",0,1,3.5
+I18-38-1590,1590 routes,"CPLEX, per-hour MILP",0,1,14.69
+I18-38-55,55 routes,"CPLEX, per-hour MILP",0,1,1.36
+I19-24-105,105 routes,"CPLEX, per-hour MILP",0,1,3.87
+I19-24-1590,1590 routes,"CPLEX, per-hour MILP",0,1,26.06
+I19-24-55,55 routes,"CPLEX, per-hour MILP",0,1,8.73
+I19-38-105,105 routes,"CPLEX, per-hour MILP",0,1,6.26
+I19-38-1590,1590 routes,"CPLEX, per-hour MILP",0,1,41.0
+I19-38-55,55 routes,"CPLEX, per-hour MILP",0,1,16.76
+I2-14-105,105 routes,"CPLEX, per-hour MILP",0,1,0.61
+I2-14-1590,1590 routes,"CPLEX, per-hour MILP",0,1,9.04
+I2-14-55,55 routes,"CPLEX, per-hour MILP",0,1,0.36
+I2-8-105,105 routes,"CPLEX, per-hour MILP",0,1,0.41
+I2-8-1590,1590 routes,"CPLEX, per-hour MILP",0,1,8.04
+I2-8-55,55 routes,"CPLEX, per-hour MILP",0,1,0.19
+I20-24-105,105 routes,"CPLEX, per-hour MILP",0,1,7.24
+I20-24-1590,1590 routes,"CPLEX, per-hour MILP",0,1,287.46
+I20-24-55,55 routes,"CPLEX, per-hour MILP",0,1,1.43
+I20-38-105,105 routes,"CPLEX, per-hour MILP",0,1,10.5
+I20-38-1590,1590 routes,"CPLEX, per-hour MILP",0,1,1459.51
+I20-38-55,55 routes,"CPLEX, per-hour MILP",0,1,2.93
+I21-24-105,105 routes,"CPLEX, per-hour MILP",0,1,2374.38
+I21-24-1590,1590 routes,"CPLEX, per-hour MILP",0,1,9049.71
+I21-24-55,55 routes,"CPLEX, per-hour MILP",0,1,19.39
+I21-38-105,105 routes,"CPLEX, per-hour MILP",0,1,2513.17
+I21-38-1590,1590 routes,"CPLEX, per-hour MILP",0,0,21600.0
+I21-38-55,55 routes,"CPLEX, per-hour MILP",0,1,107.73
+I3-14-105,105 routes,"CPLEX, per-hour MILP",0,1,1.19
+I3-14-1590,1590 routes,"CPLEX, per-hour MILP",0,1,12.06
+I3-14-55,55 routes,"CPLEX, per-hour MILP",0,1,0.5
+I3-8-105,105 routes,"CPLEX, per-hour MILP",0,1,0.67
+I3-8-1590,1590 routes,"CPLEX, per-hour MILP",0,1,11.03
+I3-8-55,55 routes,"CPLEX, per-hour MILP",0,1,0.4
+I4-14-105,105 routes,"CPLEX, per-hour MILP",0,1,0.81
+I4-14-1590,1590 routes,"CPLEX, per-hour MILP",0,1,2.2
+I4-14-55,55 routes,"CPLEX, per-hour MILP",0,1,0.45
+I4-8-105,105 routes,"CPLEX, per-hour MILP",0,1,0.42
+I4-8-1590,1590 routes,"CPLEX, per-hour MILP",0,1,1.84
+I4-8-55,55 routes,"CPLEX, per-hour MILP",0,1,0.16
+I5-14-105,105 routes,"CPLEX, per-hour MILP",0,1,0.94
+I5-14-1590,1590 routes,"CPLEX, per-hour MILP",0,1,3.41
+I5-14-55,55 routes,"CPLEX, per-hour MILP",0,1,0.63
+I5-8-105,105 routes,"CPLEX, per-hour MILP",0,1,0.44
+I5-8-1590,1590 routes,"CPLEX, per-hour MILP",0,1,3.04
+I5-8-55,55 routes,"CPLEX, per-hour MILP",0,1,0.27
+I6-14-105,105 routes,"CPLEX, per-hour MILP",0,1,1.15
+I6-14-1590,1590 routes,"CPLEX, per-hour MILP",0,1,2.85
+I6-14-55,55 routes,"CPLEX, per-hour MILP",0,1,0.51
+I6-8-105,105 routes,"CPLEX, per-hour MILP",0,1,0.51
+I6-8-1590,1590 routes,"CPLEX, per-hour MILP",0,1,2.32
+I6-8-55,55 routes,"CPLEX, per-hour MILP",0,1,0.17
+I7-14-105,105 routes,"CPLEX, per-hour MILP",0,1,1.84
+I7-14-1590,1590 routes,"CPLEX, per-hour MILP",0,1,10.03
+I7-14-55,55 routes,"CPLEX, per-hour MILP",0,1,0.98
+I7-8-105,105 routes,"CPLEX, per-hour MILP",0,1,1.12
+I7-8-1590,1590 routes,"CPLEX, per-hour MILP",0,1,9.14
+I7-8-55,55 routes,"CPLEX, per-hour MILP",0,1,0.4
+I8-16-105,105 routes,"CPLEX, per-hour MILP",0,1,0.82
+I8-16-1590,1590 routes,"CPLEX, per-hour MILP",0,1,4.82
+I8-16-55,55 routes,"CPLEX, per-hour MILP",0,1,0.34
+I8-26-105,105 routes,"CPLEX, per-hour MILP",0,1,1.22
+I8-26-1590,1590 routes,"CPLEX, per-hour MILP",0,1,17.68
+I8-26-55,55 routes,"CPLEX, per-hour MILP",0,1,0.7
+I9-16-105,105 routes,"CPLEX, per-hour MILP",0,1,1.55
+I9-16-1590,1590 routes,"CPLEX, per-hour MILP",0,1,9.5
+I9-16-55,55 routes,"CPLEX, per-hour MILP",0,1,0.92
+I9-26-105,105 routes,"CPLEX, per-hour MILP",0,1,2.01
+I9-26-1590,1590 routes,"CPLEX, per-hour MILP",0,1,29.26
+I9-26-55,55 routes,"CPLEX, per-hour MILP",0,1,1.25
+I1-14-105,105 routes,CP Optimizer,0,1,0.052
+I1-14-1590,1590 routes,CP Optimizer,0,1,0.063
+I1-14-55,55 routes,CP Optimizer,0,1,0.045
+I1-8-105,105 routes,CP Optimizer,0,1,0.075
+I1-8-1590,1590 routes,CP Optimizer,0,1,0.074
+I1-8-55,55 routes,CP Optimizer,0,1,0.079
+I10-16-105,105 routes,CP Optimizer,0,1,3.299
+I10-16-1590,1590 routes,CP Optimizer,0,1,0.116
+I10-16-55,55 routes,CP Optimizer,0,1,1.263
+I10-26-105,105 routes,CP Optimizer,0,1,4.759
+I10-26-1590,1590 routes,CP Optimizer,0,1,0.116
+I10-26-55,55 routes,CP Optimizer,0,1,1.382
+I11-16-105,105 routes,CP Optimizer,0,1,0.084
+I11-16-1590,1590 routes,CP Optimizer,0,1,0.109
+I11-16-55,55 routes,CP Optimizer,0,1,0.078
+I11-26-105,105 routes,CP Optimizer,0,1,0.072
+I11-26-1590,1590 routes,CP Optimizer,0,1,0.117
+I11-26-55,55 routes,CP Optimizer,0,1,0.065
+I12-16-105,105 routes,CP Optimizer,0,1,0.54
+I12-16-1590,1590 routes,CP Optimizer,0,1,0.122
+I12-16-55,55 routes,CP Optimizer,0,1,1.007
+I12-26-105,105 routes,CP Optimizer,0,1,2.607
+I12-26-1590,1590 routes,CP Optimizer,0,1,0.137
+I12-26-55,55 routes,CP Optimizer,0,1,0.81
+I13-16-105,105 routes,CP Optimizer,0,1,0.08
+I13-16-1590,1590 routes,CP Optimizer,0,1,0.173
+I13-16-55,55 routes,CP Optimizer,0,1,0.098
+I13-26-105,105 routes,CP Optimizer,0,1,0.083
+I13-26-1590,1590 routes,CP Optimizer,0,1,0.349
+I13-26-55,55 routes,CP Optimizer,0,1,0.079
+I14-16-105,105 routes,CP Optimizer,0,1,2.142
+I14-16-1590,1590 routes,CP Optimizer,0,1,0.321
+I14-16-55,55 routes,CP Optimizer,0,1,2.972
+I14-26-105,105 routes,CP Optimizer,0,1,3.352
+I14-26-1590,1590 routes,CP Optimizer,0,1,0.716
+I14-26-55,55 routes,CP Optimizer,0,1,3.343
+I15-24-105,105 routes,CP Optimizer,0,1,0.13
+I15-24-1590,1590 routes,CP Optimizer,0,1,0.2
+I15-24-55,55 routes,CP Optimizer,0,1,0.319
+I15-38-105,105 routes,CP Optimizer,0,1,0.865
+I15-38-1590,1590 routes,CP Optimizer,0,1,11.149
+I15-38-55,55 routes,CP Optimizer,0,1,0.707
+I16-24-105,105 routes,CP Optimizer,0,1,1.856
+I16-24-1590,1590 routes,CP Optimizer,0,1,65.784
+I16-24-55,55 routes,CP Optimizer,0,1,1.562
+I16-38-105,105 routes,CP Optimizer,0,1,11.725
+I16-38-1590,1590 routes,CP Optimizer,0,0,21600.0
+I16-38-55,55 routes,CP Optimizer,0,1,2.449
+I17-24-105,105 routes,CP Optimizer,0,1,11.419
+I17-24-1590,1590 routes,CP Optimizer,0,1,3706.196
+I17-24-55,55 routes,CP Optimizer,0,1,9.223
+I17-38-105,105 routes,CP Optimizer,0,1,21.809
+I17-38-1590,1590 routes,CP Optimizer,0,0,21600.0
+I17-38-55,55 routes,CP Optimizer,0,1,13.546
+I18-24-105,105 routes,CP Optimizer,0,1,0.469
+I18-24-1590,1590 routes,CP Optimizer,0,1,0.3
+I18-24-55,55 routes,CP Optimizer,0,1,0.461
+I18-38-105,105 routes,CP Optimizer,0,1,9.949
+I18-38-1590,1590 routes,CP Optimizer,0,1,738.84
+I18-38-55,55 routes,CP Optimizer,0,1,1.653
+I19-24-105,105 routes,CP Optimizer,0,1,0.684
+I19-24-1590,1590 routes,CP Optimizer,0,1,12.996
+I19-24-55,55 routes,CP Optimizer,0,1,2.482
+I19-38-105,105 routes,CP Optimizer,0,1,13.516
+I19-38-1590,1590 routes,CP Optimizer,0,0,21600.0
+I19-38-55,55 routes,CP Optimizer,0,1,5.702
+I2-14-105,105 routes,CP Optimizer,0,1,0.05
+I2-14-1590,1590 routes,CP Optimizer,0,1,0.077
+I2-14-55,55 routes,CP Optimizer,0,1,0.051
+I2-8-105,105 routes,CP Optimizer,0,1,0.076
+I2-8-1590,1590 routes,CP Optimizer,0,1,0.074
+I2-8-55,55 routes,CP Optimizer,0,1,0.078
+I20-24-105,105 routes,CP Optimizer,0,1,12.387
+I20-24-1590,1590 routes,CP Optimizer,0,0,21600.0
+I20-24-55,55 routes,CP Optimizer,0,1,2.191
+I20-38-105,105 routes,CP Optimizer,0,1,348.092
+I20-38-1590,1590 routes,CP Optimizer,0,0,21600.0
+I20-38-55,55 routes,CP Optimizer,0,1,5.893
+I21-24-105,105 routes,CP Optimizer,0,1,1211.744
+I21-24-1590,1590 routes,CP Optimizer,0,0,21600.0
+I21-24-55,55 routes,CP Optimizer,0,1,57.585
+I21-38-105,105 routes,CP Optimizer,0,0,21600.0
+I21-38-1590,1590 routes,CP Optimizer,0,0,21600.0
+I21-38-55,55 routes,CP Optimizer,0,1,99.074
+I3-14-105,105 routes,CP Optimizer,0,1,0.078
+I3-14-1590,1590 routes,CP Optimizer,0,1,0.088
+I3-14-55,55 routes,CP Optimizer,0,1,0.055
+I3-8-105,105 routes,CP Optimizer,0,1,0.077
+I3-8-1590,1590 routes,CP Optimizer,0,1,0.09
+I3-8-55,55 routes,CP Optimizer,0,1,0.075
+I4-14-105,105 routes,CP Optimizer,0,1,0.057
+I4-14-1590,1590 routes,CP Optimizer,0,1,0.065
+I4-14-55,55 routes,CP Optimizer,0,1,0.049
+I4-8-105,105 routes,CP Optimizer,0,1,0.067
+I4-8-1590,1590 routes,CP Optimizer,0,1,0.068
+I4-8-55,55 routes,CP Optimizer,0,1,0.07
+I5-14-105,105 routes,CP Optimizer,0,1,0.061
+I5-14-1590,1590 routes,CP Optimizer,0,1,0.076
+I5-14-55,55 routes,CP Optimizer,0,1,0.049
+I5-8-105,105 routes,CP Optimizer,0,1,0.075
+I5-8-1590,1590 routes,CP Optimizer,0,1,0.075
+I5-8-55,55 routes,CP Optimizer,0,1,0.075
+I6-14-105,105 routes,CP Optimizer,0,1,0.061
+I6-14-1590,1590 routes,CP Optimizer,0,1,0.085
+I6-14-55,55 routes,CP Optimizer,0,1,0.055
+I6-8-105,105 routes,CP Optimizer,0,1,0.064
+I6-8-1590,1590 routes,CP Optimizer,0,1,0.085
+I6-8-55,55 routes,CP Optimizer,0,1,0.064
+I7-14-105,105 routes,CP Optimizer,0,1,0.281
+I7-14-1590,1590 routes,CP Optimizer,0,1,0.207
+I7-14-55,55 routes,CP Optimizer,0,1,0.063
+I7-8-105,105 routes,CP Optimizer,0,1,0.138
+I7-8-1590,1590 routes,CP Optimizer,0,1,0.194
+I7-8-55,55 routes,CP Optimizer,0,1,0.064
+I8-16-105,105 routes,CP Optimizer,0,1,0.082
+I8-16-1590,1590 routes,CP Optimizer,0,1,0.09
+I8-16-55,55 routes,CP Optimizer,0,1,0.081
+I8-26-105,105 routes,CP Optimizer,0,1,0.061
+I8-26-1590,1590 routes,CP Optimizer,0,1,0.083
+I8-26-55,55 routes,CP Optimizer,0,1,0.054
+I9-16-105,105 routes,CP Optimizer,0,1,0.424
+I9-16-1590,1590 routes,CP Optimizer,0,1,0.108
+I9-16-55,55 routes,CP Optimizer,0,1,0.573
+I9-26-105,105 routes,CP Optimizer,0,1,0.448
+I9-26-1590,1590 routes,CP Optimizer,0,1,0.098
+I9-26-55,55 routes,CP Optimizer,0,1,0.54
+I1-14-105,105 routes,CP-SAT,0,1,0.027
+I1-14-1590,1590 routes,CP-SAT,0,1,0.041
+I1-14-55,55 routes,CP-SAT,0,1,0.02
+I1-8-105,105 routes,CP-SAT,0,1,0.02
+I1-8-1590,1590 routes,CP-SAT,0,1,0.032
+I1-8-55,55 routes,CP-SAT,0,1,0.07
+I10-16-105,105 routes,CP-SAT,0,1,0.292
+I10-16-1590,1590 routes,CP-SAT,0,1,0.16
+I10-16-55,55 routes,CP-SAT,0,1,0.124
+I10-26-105,105 routes,CP-SAT,0,1,0.335
+I10-26-1590,1590 routes,CP-SAT,0,1,0.188
+I10-26-55,55 routes,CP-SAT,0,1,0.153
+I11-16-105,105 routes,CP-SAT,0,1,0.048
+I11-16-1590,1590 routes,CP-SAT,0,1,0.14
+I11-16-55,55 routes,CP-SAT,0,1,0.03
+I11-26-105,105 routes,CP-SAT,0,1,0.065
+I11-26-1590,1590 routes,CP-SAT,0,1,0.176
+I11-26-55,55 routes,CP-SAT,0,1,0.042
+I12-16-105,105 routes,CP-SAT,0,1,0.048
+I12-16-1590,1590 routes,CP-SAT,0,1,0.164
+I12-16-55,55 routes,CP-SAT,0,1,0.04
+I12-26-105,105 routes,CP-SAT,0,1,0.171
+I12-26-1590,1590 routes,CP-SAT,0,1,0.2
+I12-26-55,55 routes,CP-SAT,0,1,0.049
+I13-16-105,105 routes,CP-SAT,0,1,0.066
+I13-16-1590,1590 routes,CP-SAT,0,1,0.413
+I13-16-55,55 routes,CP-SAT,0,1,0.038
+I13-26-105,105 routes,CP-SAT,0,1,0.082
+I13-26-1590,1590 routes,CP-SAT,0,1,0.497
+I13-26-55,55 routes,CP-SAT,0,1,0.049
+I14-16-105,105 routes,CP-SAT,0,1,0.129
+I14-16-1590,1590 routes,CP-SAT,0,1,0.576
+I14-16-55,55 routes,CP-SAT,0,1,0.304
+I14-26-105,105 routes,CP-SAT,0,1,0.283
+I14-26-1590,1590 routes,CP-SAT,0,1,0.677
+I14-26-55,55 routes,CP-SAT,0,1,0.335
+I15-24-105,105 routes,CP-SAT,0,1,0.057
+I15-24-1590,1590 routes,CP-SAT,0,1,0.148
+I15-24-55,55 routes,CP-SAT,0,1,0.048
+I15-38-105,105 routes,CP-SAT,0,1,0.118
+I15-38-1590,1590 routes,CP-SAT,0,1,0.519
+I15-38-55,55 routes,CP-SAT,0,1,0.075
+I16-24-105,105 routes,CP-SAT,0,1,0.228
+I16-24-1590,1590 routes,CP-SAT,0,1,4.129
+I16-24-55,55 routes,CP-SAT,0,1,0.107
+I16-38-105,105 routes,CP-SAT,0,1,2.617
+I16-38-1590,1590 routes,CP-SAT,0,1,18.719
+I16-38-55,55 routes,CP-SAT,0,1,0.222
+I17-24-105,105 routes,CP-SAT,0,1,0.56
+I17-24-1590,1590 routes,CP-SAT,0,1,13.059
+I17-24-55,55 routes,CP-SAT,0,1,1.235
+I17-38-105,105 routes,CP-SAT,0,1,1.827
+I17-38-1590,1590 routes,CP-SAT,0,1,21.927
+I17-38-55,55 routes,CP-SAT,0,1,1.693
+I18-24-105,105 routes,CP-SAT,0,1,0.086
+I18-24-1590,1590 routes,CP-SAT,0,1,0.424
+I18-24-55,55 routes,CP-SAT,0,1,0.046
+I18-38-105,105 routes,CP-SAT,0,1,0.804
+I18-38-1590,1590 routes,CP-SAT,0,1,2.264
+I18-38-55,55 routes,CP-SAT,0,1,0.149
+I19-24-105,105 routes,CP-SAT,0,1,0.099
+I19-24-1590,1590 routes,CP-SAT,0,1,1.116
+I19-24-55,55 routes,CP-SAT,0,1,0.214
+I19-38-105,105 routes,CP-SAT,0,1,1.09
+I19-38-1590,1590 routes,CP-SAT,0,1,14.031
+I19-38-55,55 routes,CP-SAT,0,1,1.982
+I2-14-105,105 routes,CP-SAT,0,1,0.032
+I2-14-1590,1590 routes,CP-SAT,0,1,0.057
+I2-14-55,55 routes,CP-SAT,0,1,0.078
+I2-8-105,105 routes,CP-SAT,0,1,0.024
+I2-8-1590,1590 routes,CP-SAT,0,1,0.048
+I2-8-55,55 routes,CP-SAT,0,1,0.02
+I20-24-105,105 routes,CP-SAT,0,1,0.668
+I20-24-1590,1590 routes,CP-SAT,0,1,45.851
+I20-24-55,55 routes,CP-SAT,0,1,0.147
+I20-38-105,105 routes,CP-SAT,0,1,6.761
+I20-38-1590,1590 routes,CP-SAT,0,1,440.504
+I20-38-55,55 routes,CP-SAT,0,1,0.911
+I21-24-105,105 routes,CP-SAT,0,1,49.954
+I21-24-1590,1590 routes,CP-SAT,0,1,822.363
+I21-24-55,55 routes,CP-SAT,0,1,7.334
+I21-38-105,105 routes,CP-SAT,0,1,177.669
+I21-38-1590,1590 routes,CP-SAT,0,1,1510.389
+I21-38-55,55 routes,CP-SAT,0,1,18.343
+I3-14-105,105 routes,CP-SAT,0,1,0.036
+I3-14-1590,1590 routes,CP-SAT,0,1,0.075
+I3-14-55,55 routes,CP-SAT,0,1,0.027
+I3-8-105,105 routes,CP-SAT,0,1,0.028
+I3-8-1590,1590 routes,CP-SAT,0,1,0.065
+I3-8-55,55 routes,CP-SAT,0,1,0.02
+I4-14-105,105 routes,CP-SAT,0,1,0.031
+I4-14-1590,1590 routes,CP-SAT,0,1,0.061
+I4-14-55,55 routes,CP-SAT,0,1,0.058
+I4-8-105,105 routes,CP-SAT,0,1,0.021
+I4-8-1590,1590 routes,CP-SAT,0,1,0.048
+I4-8-55,55 routes,CP-SAT,0,1,0.071
+I5-14-105,105 routes,CP-SAT,0,1,0.032
+I5-14-1590,1590 routes,CP-SAT,0,1,0.069
+I5-14-55,55 routes,CP-SAT,0,1,0.068
+I5-8-105,105 routes,CP-SAT,0,1,0.022
+I5-8-1590,1590 routes,CP-SAT,0,1,0.053
+I5-8-55,55 routes,CP-SAT,0,1,0.019
+I6-14-105,105 routes,CP-SAT,0,1,0.038
+I6-14-1590,1590 routes,CP-SAT,0,1,0.1
+I6-14-55,55 routes,CP-SAT,0,1,0.035
+I6-8-105,105 routes,CP-SAT,0,1,0.028
+I6-8-1590,1590 routes,CP-SAT,0,1,0.082
+I6-8-55,55 routes,CP-SAT,0,1,0.023
+I7-14-105,105 routes,CP-SAT,0,1,0.05
+I7-14-1590,1590 routes,CP-SAT,0,1,0.218
+I7-14-55,55 routes,CP-SAT,0,1,0.034
+I7-8-105,105 routes,CP-SAT,0,1,0.034
+I7-8-1590,1590 routes,CP-SAT,0,1,0.2
+I7-8-55,55 routes,CP-SAT,0,1,0.026
+I8-16-105,105 routes,CP-SAT,0,1,0.038
+I8-16-1590,1590 routes,CP-SAT,0,1,0.074
+I8-16-55,55 routes,CP-SAT,0,1,0.024
+I8-26-105,105 routes,CP-SAT,0,1,0.049
+I8-26-1590,1590 routes,CP-SAT,0,1,0.087
+I8-26-55,55 routes,CP-SAT,0,1,0.034
+I9-16-105,105 routes,CP-SAT,0,1,0.043
+I9-16-1590,1590 routes,CP-SAT,0,1,0.099
+I9-16-55,55 routes,CP-SAT,0,1,0.034
+I9-26-105,105 routes,CP-SAT,0,1,0.059
+I9-26-1590,1590 routes,CP-SAT,0,1,0.118
+I9-26-55,55 routes,CP-SAT,0,1,0.047

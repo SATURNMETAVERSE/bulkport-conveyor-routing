@@ -1,0 +1,1 @@
+{"instance": "I17-38x2-55", "solver": "cpsat", "model": "interval", "seed": 2, "status": "NO_RESULT", "exit_code": 137, "host": "slurm-compute-h23c8-u14-svn3", "slurm": "8241496_145"}

@@ -1,0 +1,10 @@
+The data of this repository -- the derived instances in data/longer-horizons/ and data/calendars/, the parsed
+logs in data/published_logs.json, and the run records, plans, logs and checks in results/ and analysis/ -- are
+licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Meryem Settati.
+
+They derive from the dataset of Mallah, Aloullal, Kamach, Masmoudi, Kouiss and Chebak, "Bulk port routing models'
+dataset and solutions", Mendeley Data, Version 1, 2022, doi:10.17632/m69nbt37tz.1, also licensed under CC BY 4.0.
+When you use them, please cite that dataset and the paper of this repository (CITATION.cff).

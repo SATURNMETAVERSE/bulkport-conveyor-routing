@@ -1,0 +1,128 @@
+macro,value,note
+resCPSATopt,126,instances proven optimal by CP-SAT in every seed
+resCPSATmax,"1{,}767","s, slowest CP-SAT run: I21-38-1590"
+resCPSATmaxInst,I21-38-1590,
+resCPSAThardMedian,1.2,"s, median over the 37 open instances of the median over seeds"
+resCPSAThardMax,"1{,}510","s, largest per-instance median on the open instances"
+resCPSATunderOne,104,instances whose median CP-SAT time is under 1 s
+resReproOptAll,79,"original MILP proven optimal by CPLEX, 32 or 64 GB"
+resReproOptThirtyTwo,72,original MILP proven optimal by CPLEX at 32 GB
+nReproMem,19,runs stopped for memory at 32 GB on instances with a published log
+nReproOptSixtyFour,7,"of these, proven optimal at 64 GB"
+nReproMemSixtyFour,12,"of these, stopped again at 64 GB"
+resReproOpt,77 of 77,published optima found again (instances we proved)
+resReproFirst,108 of 109,same first incumbent as the published log
+resReproFirstDiff,I10-16-1590,
+resReproTL,19,published time-limit runs that stop at the limit again
+resReproTLclosed,2,published time-limit runs now proven optimal
+resReproTLclosedInst,"I10-16-105, I19-24-55",
+resReproTLmem,1,
+resReproOptTL,1,published optima that our run does not prove within 6 h
+resReproOptTLInst,I13-26-105,
+resReproOptMem,11,published optima beyond 64 GB on our cluster
+resHourlyOpt,125,instances proven optimal by CPLEX on the per-hour MILP
+resHourlyOpen,36,
+resHourlyOpenMedian,22,"s, median over open instances it proves"
+resHourlyOpenMax,"9{,}050",
+resHourlyUnsolved,I21-38-1590,
+resHourlyUnsolvedGap,0.2\%,final cost above the optimum
+resHourlyMedianAll,2.8,"s, median time of the per-hour MILP over the instances it proves"
+resHourlyUnderMinute,114,instances proven by the per-hour MILP within a minute
+resHourlySpeedMed,22,"median ratio per-hour CPLEX time / CP-SAT median time, 125 instances both prove"
+resStrongOpt,116,
+resStrongHard,27 of the 37,open instances proven by CPLEX on the compact MILP
+resStrongSpeedMed,264,"median ratio compact-CPLEX time / CP-SAT median time, open instances both prove"
+resStrongSpeedRange,"21 to 47{,}577",
+resStrongWorstGap,43\%,"compact MILP, largest final excess over the optimum: I17-38-1590"
+resStrongWorstInst,I17-38-1590,
+resCPOany,119,instances proven optimal by CP Optimizer in at least one seed
+resCPOall,118,... in every seed
+resCPOopenAny,30,
+resCPOhardMedian,9.2,"s, open instances proven in every seed"
+resAblOrig,77,
+resAblCompact,113,
+resAblHourly,121,
+resAblCP,126,
+resAblOrigPrecheck,18,stopped by the memory pre-check
+resAblOrigKilled,12,killed for memory (exit code 137)
+resAblOrigJobLimit,13,no result: 7.5-hour job limit
+resAblOrigTL,6,reached the 6-hour solver limit
+resAblOrigTLplan,5,... of which with a plan
+resAblCompactKilled,2,
+resAblPerhourKilled,0,
+resAblHourlySeedRange,121,
+resAblHourlyAny,121,
+resAblRatioOriginal,"5{,}691","median time ratio Original MILP / interval model, 77 instances both prove"
+resAblRatioCompact,257,"median time ratio Compact MILP / interval model, 113 instances both prove"
+resAblRatioPerhour,91,"median time ratio Per-hour MILP / interval model, 121 instances both prove"
+resExpFourCpsatOpt,7,
+resExpFourCpsatNoPlan,8,runs without any plan (memory)
+resExpFourCpoptOpt,3,
+resExpFourCpoptNoPlan,0,runs without any plan (memory)
+resExpFourPerhourOpt,10,
+resExpFourPerhourNoPlan,4,runs without any plan (memory)
+resExpFourCompactOpt,2,
+resExpFourCompactNoPlan,6,runs without any plan (memory)
+resExpFourOriginalOpt,0,
+resExpFourOriginalNoPlan,12,runs without any plan (memory)
+resExpFourOpt,7,"CP-SAT, instances proven optimal"
+resExpFourAnyOpt,11,instances proven optimal by at least one method
+resExpFourOrigPrecheck,4,original MILP: stopped by the memory estimate before building
+resExpFourOrigKilled,8,original MILP: killed by the scheduler at 32 GB
+resExpFourCpsatEvery,7,proven by CP-SAT in each of its three runs
+resExpFourHourlyConfirmed,5,per-hour MILP optima equal to CP-SAT's exact optimum
+resExpFourHourlyNotExact,1,... within the 0.01% gap but above it
+resExpFourHourlyNotExactInst,I17-38x2-105,
+resExpFourHourlyNotExactGap,0.0007\%,
+resExpFourHourlyUnconfirmed,4,per-hour optima that CP-SAT does not prove
+resExpFourGapTwo,0.0\%,"median gap of the best plan to the best bound, 30 days"
+resExpFourGapMaxTwo,52\%,
+resExpFourClosedTwo,8,instances whose best plan is within 0.01% of the best bound
+resExpFourGapFour,15\%,"median gap of the best plan to the best bound, 60 days"
+resExpFourGapMaxFour,67\%,
+resExpFourClosedFour,2,instances whose best plan is within 0.01% of the best bound
+resExpFourGapEight,37\%,"median gap of the best plan to the best bound, 120 days"
+resExpFourGapMaxEight,95\%,
+resExpFourClosedEight,1,instances whose best plan is within 0.01% of the best bound
+resExpFourBoundHourly,22,instances whose best bound comes from the per-hour MILP
+resExpFourBoundCPSAT,14,
+resExpFourBoundOther,0,
+resExpFourCPSATmemInst,"I17-38x2-1590, I17-38x2-55, I17-38x4-105, I19-38x4-105, I21-38x8-55",8 runs
+resExpFourBestCPSAT,25,instances where CP-SAT finds the best known plan
+resExpFourBestHourly,11,... CPLEX on the per-hour MILP
+resExpFourBestCPO,25,... CP Optimizer
+resExpFourBestOnlyCPO,11,... CP Optimizer alone
+resExpFourBestCPOTwo,8,
+resExpFourBestCPSATTwo,12,
+resExpFourBestCPOFour,9,
+resExpFourBestCPSATFour,8,
+resExpFourBestCPOEight,8,
+resExpFourBestCPSATEight,5,
+resExpFourBestOnlyCPSAT,10,... CP-SAT alone
+resExpFourBestOnlyHourly,0,... per-hour MILP alone
+resExpFourN,36,
+resExpFourHourlyBeatsCP,0,instances where the per-hour MILP's plan beats both CP solvers
+resExpFourCPBeatsHourly,25,... where a CP solver's plan beats the per-hour MILP's (or it has none)
+resExpFourCPSATruns,108,
+resExpFourCPSATinstNoPlan,0,instances where no CP-SAT run has a plan
+resReplanAgree,250 of 250,CPLEX optima equal to CP-SAT's (within 0.01%)
+resReplanScen,252,
+resReplanCPopt,756,"CP-SAT runs proven optimal, of 756"
+resReplanCPruns,756,
+resReplanCPmax,212,"s, slowest CP-SAT run: breakdown I21-38-1590"
+resReplanCPmaxInst,I21-38-1590,
+resReplanCPmed,$<$0.1,
+resReplanMILPopt,250,"CPLEX per-hour scenarios proven optimal, of 252"
+resReplanMILPmed,0.7,
+resReplanMILPunsolved,"I21-38-1590 (breakdown), I21-38-1590 (delay)",
+resReplanMILPbuild,604,"s, longest CPLEX run including reading the model"
+resReplanCostBreak,337.5,
+resReplanCostDelay,"1{,}100.7",
+resReplanNeg,5,late-vessel scenarios whose cost decreases
+resReplanNegBreak,0,
+resRunsTotal,"3{,}962",runs in the archive
+resRunsWithPlan,"3{,}850",
+resCheckerIssues,0,runs whose plan the checker rejects
+resObjMismatchCPO,25,CP Optimizer runs reporting a rounded objective
+resObjMismatchCPLEX,11,CPLEX time-limit runs whose objective exceeds the plan's cost
+resObjMismatchMax,0.3\%,

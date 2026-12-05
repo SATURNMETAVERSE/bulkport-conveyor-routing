@@ -1,0 +1,11 @@
+instance,model,highs_status,highs_obj,highs_bound,highs_sec,known_obj,match
+I3-8-55,perhour,Optimal,252.0,252.0,4,252.0,True
+I7-8-55,perhour,Optimal,667.5,667.5,3,667.5,True
+I13-16-55,perhour,Optimal,393.0,393.0,2,393.0,True
+I18-24-55,perhour,Optimal,2542.0,2542.0,7,2542.0,True
+I15-24-55,perhour,Optimal,9269.5,9269.5,8,9269.5,True
+I9-16-55,perhour,Optimal,14705.0,14705.0,14,14705.0,True
+I12-16-55,perhour,Optimal,8573.1,8573.1,7,8573.1,True
+I16-24-55,perhour,Optimal,57699.0,57699.0,75,57699.0,True
+I19-24-55,perhour,Optimal,54656.1,54656.1,100,54656.1,True
+I14-16-55,perhour,Optimal,69378.8,69378.8,27,69378.8,True

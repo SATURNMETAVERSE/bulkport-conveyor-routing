@@ -1,0 +1,13 @@
+instance,highs_status,highs_obj,paper_cplex_obj,paper_status,match,checker_obj,unserved_demands,rows,cols
+I1-8-55,Optimal,0.0,0.0,optimal,True,0.0,0,20312,158440
+I3-8-55,Optimal,252.0,252.0,optimal,True,252.0,0,40758,316840
+I9-16-55,Optimal,14705.0,14705.0,optimal,True,14705.0,1,56976,455480
+I15-24-55,Optimal,9269.5,9269.5,optimal,True,9269.5,0,61443,475320
+I7-8-55,Optimal,667.5,667.5,optimal,True,667.5,0,77581,594040
+I12-16-55,Optimal,8573.1,8573.1,optimal,True,8573.1,0,82287,633680
+I15-38-55,Optimal,9726.5,9726.5,optimal,True,9726.5,0,89212,752562
+I7-14-55,Optimal,667.5,667.5,optimal,True,667.5,0,101933,851458
+I18-24-55,Optimal,2542.0,2542.0,optimal,True,2542.0,0,122555,950520
+I1-14-105,Optimal,0.0,0.0,optimal,True,0.0,0,55988,529258
+I9-16-105,Optimal,12366.0,12366.0,optimal,True,12366.0,0,100493,869480
+I15-24-105,Optimal,738.0,738.0,optimal,True,738.0,0,108423,907320

@@ -1,0 +1,1 @@
+{"instance": "I21-38-55", "solver": "cpsat-on-milp", "model": "paper", "seed": 1, "status": "NO_RESULT", "exit_code": 137, "host": "slurm-compute-h22d5-u30-svn3", "slurm": "8241629_84"}

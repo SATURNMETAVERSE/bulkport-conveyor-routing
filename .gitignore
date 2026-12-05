@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+data/m69nbt37tz-1/
+*.lp
+*.lp.gz
+*.sol
+slurm/logs/*
+!slurm/logs/.gitkeep
+analysis/figures/*.aux
+analysis/figures/*.log

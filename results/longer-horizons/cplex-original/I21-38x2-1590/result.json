@@ -1,0 +1,1 @@
+{"instance": "I21-38x2-1590", "solver": "cplex", "model": "paper", "seed": 0, "host": "slurm-compute-h21c5-u30-svn1", "hmax": 720, "instance_json": "exp4/instances/I21-38x2-1590.json", "status": "MEMORY_LIMIT", "rows": 9306191, "cols": 274752468, "nnz": 84250562364, "bytes_per_nnz_lower_bound": 12, "min_gb_needed": 941.6, "mem_limit_gb": 32.0}

@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the paper below and the dataset of Mallah et al. (2022)."
+title: "Bulk-port belt-conveyor routing: four formulations, every run, verified optima"
+type: software
+authors:
+  - family-names: Settati
+    given-names: Meryem
+    orcid: "https://orcid.org/0009-0005-5082-5814"
+    affiliation: "International Artificial Intelligence Center of Morocco (AI Movement), Mohammed VI Polytechnic University"
+license: MIT
+date-released: "2026-11-19"
+version: "1.0.0"
+repository-code: "https://github.com/SATURNMETAVERSE/bulkport-conveyor-routing"
+preferred-citation:
+  type: article
+  title: "Formulation Matters in Bulk-Port Belt-Conveyor Routing: Interval Constraint Programming Versus Time-Indexed Mixed-Integer Programming"
+  authors:
+    - family-names: Settati
+      given-names: Meryem
+      orcid: "https://orcid.org/0009-0005-5082-5814"
+  journal: "Computers & Operations Research"
+  year: 2026
+  notes: "Submitted"
+references:
+  - type: dataset
+    title: "Bulk port routing models' dataset and solutions"
+    authors:
+      - family-names: Mallah
+        given-names: Sara
+      - family-names: Aloullal
+        given-names: Afaf
+      - family-names: Kamach
+        given-names: Oulaid
+      - family-names: Masmoudi
+        given-names: Malek
+      - family-names: Kouiss
+        given-names: Khalid
+      - family-names: Chebak
+        given-names: Ahmed
+    year: 2022
+    doi: "10.17632/m69nbt37tz.1"
+    publisher:
+      name: "Mendeley Data"

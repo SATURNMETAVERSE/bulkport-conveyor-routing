@@ -1,0 +1,4 @@
+routes,equipment,tte,ttr_min,ttr_max,sources,destinations,pairs,max_routes_per_pair,max_equipment_per_route
+55,125,0.3963636363636364,0.1,0.65,7,15,55,1,14
+105,125,0.40333333333333343,0.1,0.65,8,15,60,2,14
+1590,125,0.49930817610062184,0.1,0.65,33,15,233,32,14
