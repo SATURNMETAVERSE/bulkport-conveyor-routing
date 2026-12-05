@@ -232,11 +232,20 @@ def check_solution(inst, rdata, sol, eps=1e-6):
         lists = [list(range(0, d.nq1))]
         if d.n_equip == 2:
             lists.append(list(range(d.nq1, d.nq1 + d.nq2)))
-        for lst in lists:
-            for a, b in zip(lst, lst[1:]):
+        # (R2): next quality starts ceil(ttr) + h + theta + b after the previous one, where theta is the
+        # gap of the demand kind and b waits for the quality at the same position of the other list
+        theta = {"Vessel": 2, "Stock": 1, "Truck": 0}[d.name.split("_")[0]]
+        for li, lst in enumerate(lists):
+            other = lists[1 - li] if len(lists) == 2 else []
+            for pos, (a, b) in enumerate(zip(lst, lst[1:])):
                 qa, qb = qs[a], qs[b]
                 ra = routes[qa["route"]]
-                gaps_succ.append(qb["start"] - (qa["start"] + math.ceil(ra.ttr) + d.qualities[a].h))
+                gap = qb["start"] - (qa["start"] + math.ceil(ra.ttr) + d.qualities[a].h)
+                gaps_succ.append(gap)
+                b_a = max(0, d.qualities[other[pos]].h - d.qualities[a].h) if pos < len(other) else 0
+                if abs(gap - (theta + b_a)) > eps:
+                    issues.append(f"{d.name}/{d.qualities[b].name}: starts {gap} h after the previous quality ends, "
+                                  f"rule (R2) requires {theta + b_a}")
         if d.n_equip == 2:
             q1, q2 = qs[0], qs[d.nq1]
             s1 = q1["start"] + math.ceil(routes[q1["route"]].ttr)

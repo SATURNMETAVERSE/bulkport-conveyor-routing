@@ -63,6 +63,11 @@ These steps take a few minutes on a laptop and need no commercial solver.
    bash analysis/make_all.sh
    ```
    The outputs in `analysis/generated/` are those of the paper; `git diff` shows any change.
+5. Run the independent checker again on all 3,499 archived plans (about 5 minutes):
+   ```
+   python analysis/recheck_plans.py
+   ```
+   It writes `results/checks/checker-recheck.csv`; every plan passes.
 
 ## From the paper to the files
 
