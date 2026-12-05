@@ -1,5 +1,7 @@
 # Bulk-port belt-conveyor routing: four formulations, every run, verified optima
 
+[![DOI](https://zenodo.org/badge/1484433598.svg)](https://doi.org/10.5281/zenodo.24856329)
+
 This repository accompanies the paper
 
 > M. Settati, *Formulation Matters in Bulk-Port Belt-Conveyor Routing: Interval Constraint Programming Versus
